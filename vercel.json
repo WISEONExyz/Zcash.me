@@ -1,0 +1,3 @@
+{
+  "devCommand": "npx --yes serve public -l 3000"
+}
